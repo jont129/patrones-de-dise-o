@@ -1,0 +1,19 @@
+# Archivos generados por el ejercicio 4
+*.txt
+mensajes_output.txt
+salida.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# PHP
+vendor/
+composer.lock
